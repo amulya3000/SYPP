@@ -21,10 +21,7 @@
 /vendor
 Homestead.json
 Homestead.yaml
-Thumbs.db
-resources/views/employee/
-resources/views/layouts/
-resources/views/site/
+Thumbs.db``
 resources/css/app.css
 resources/js/app.js
 resources/js/bootstrap.js
