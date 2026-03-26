@@ -22,9 +22,6 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
-resources/views/admin
-resources/views/auth
-resources/views/customer/
 resources/views/employee/
 resources/views/layouts/
 resources/views/site/
